@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Odacity - Fashion Clothing</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#e86830', // 主橙色
+                        grayBg: '#888888', // 页面灰色背景
+                        darkGray: '#555555'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .vertical-line {
+                background-image: linear-gradient(to bottom, rgba(255,255,255,0.2) 1px, transparent 1px);
+                background-size: 100% 80px;
+            }
+            .orange-circle {
+                position: absolute;
+                width: 320px;
+                height: 320px;
+                border: 16px solid #e86830;
+                border-radius: 50%;
+                z-index: 0;
+            }
+        }
+    </style>
+</head>
+<body class="bg-grayBg text-white vertical-line">
+    <!-- Header Navbar -->
+    <header class="container mx-auto px-4 py-4 flex items-center justify-between relative z-10">
+        <div class="text-2xl font-bold">
+            <span class="text-primary">o</span>dacity
+        </div>
+        <nav class="hidden md:flex gap-10 text-sm">
+            <a href="#about" class="hover:text-primary transition">About</a>
+            <a href="#offer" class="hover:text-primary transition">Offer</a>
+            <a href="#shop" class="hover:text-primary transition">Shop</a>
+            <a href="#contact" class="hover:text-primary transition">Conatct</a>
+        </nav>
+        <button class="border border-primary px-5 py-1 rounded-lg text-sm hover:bg-primary hover:text-white transition">Login</button>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="container mx-auto px-4 grid md:grid-cols-2 gap-6 items-center relative min-h-[70vh]">
+        <div class="space-y-6">
+            <h1 class="text-[clamp(2rem,5vw,3rem)] font-bold leading-tight">
+                Clothes mean nothing until someone lives in them
+            </h1>
+            <p class="text-gray-200 max-w-md">Style is a way to say who you are without having to speak</p>
+            <button class="bg-primary px-8 py-3 text-lg font-medium hover:opacity-90 transition">Shop</button>
+        </div>
+        <div class="relative flex justify-end">
+            <div class="orange-circle top-10 right-0"></div>
+            <img src="https://images.unsplash.com/photo-1541099649105-f698b02d00a0?w=600" alt="Fashion model" class="relative z-10 w-[85%] object-cover">
+        </div>
+    </section>
+
+    <!-- Global Brand Section -->
+    <section class="container mx-auto px-4 py-12">
+        <h3 class="text-xl font-semibold mb-6">Global Brand</h3>
+        <div class="flex flex-wrap items-center gap-8 md:gap-12">
+            <div class="w-20 opacity-80"><i class="fa-solid fa-wind text-4xl"></i></div>
+            <div class="w-20 opacity-80"><i class="fa-solid fa-horse text-4xl"></i></div>
+            <div class="w-20 opacity-80 text-3xl font-bold">Levi's</div>
+            <div class="w-28 opacity-80 text-sm font-medium">*CITY FASHION*</div>
+        </div>
+        <p class="text-xs text-gray-300 mt-4 max-w-2xl">
+            What you wear is how you present yourself to the world, especially today, when human contacts are so quick. Fashion is instant language I firmly believe that with the right footwear one can rule the world.
+        </p>
+    </section>
+
+    <!-- Top Category Section -->
+    <section class="container mx-auto px-4 py-8">
+        <h3 class="text-xl font-semibold mb-6">Top Category</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <!-- Cat 1 -->
+            <div>
+                <img src="https://images.unsplash.com/photo-1593720213428-28a5b9e94613?w=400" alt="Dress style" class="w-full h-80 object-cover">
+            </div>
+            <!-- Cat 2 -->
+            <div class="relative">
+                <img src="https://images.unsplash.com/photo-1524503036112-b19025f4cc94?w=400" alt="Casual style" class="w-full h-80 object-cover">
+                <div class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-primary px-4 py-2 text-sm font-medium">Full Body Out Come</div>
+            </div>
+            <!-- Cat 3 -->
+            <div>
+                <img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=400" alt="Polka dress" class="w-full h-80 object-cover">
+            </div>
+        </div>
+        <div class="mt-8 max-w-3xl space-y-4">
+            <p>You can have anything you want in life if you dress for it<br>
+            Clothes mean nothing until someone lives in them.<br>
+            Style is a way to say who you are without having to speak</p>
+            <p class="text-center md:text-right mt-6 text-gray-100">
+                Don't be into trends. Don't make fashion own you, but you decide what you are, what you want to express by the way you dress and the way to live
+            </p>
+        </div>
+    </section>
+
+    <!-- Brighten Up Daily Routine -->
+    <section class="container mx-auto px-4 py-10">
+        <h3 class="text-xl font-semibold mb-6">Brighten Up your Daily Routine</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+            <!-- Item 1 -->
+            <div class="relative">
+                <img src="https://images.unsplash.com/photo-1524503036112-b19025f4cc94?w=300" alt="Coat" class="w-full h-64 object-cover">
+                <div class="absolute bottom-0 left-0 right-0 bg-primary/80 p-2 flex justify-between text-xs">
+                    <span>Emotional brunette woman bluecoat</span>
+                    <span class="bg-white text-black px-2">$30</span>
+                </div>
+            </div>
+            <!-- Item 2 -->
+            <div>
+                <img src="https://images.unsplash.com/photo-1594067598377-beb4c7685c4f?w=300" alt="Strip dress" class="w-full h-64 object-cover">
+            </div>
+            <!-- Item 3 -->
+            <div>
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=300" alt="Orange dress" class="w-full h-64 object-cover">
+            </div>
+            <!-- Item 4 -->
+            <div>
+                <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=300" alt="Orange top" class="w-full h-64 object-cover">
+            </div>
+        </div>
+
+        <!-- Split Banner Section -->
+        <div class="grid md:grid-cols-2 gap-0 mt-10">
+            <div>
+                <img src="https://images.unsplash.com/photo-1593720213428-28a5b9e94613?w=600" alt="Blue dress" class="w-full h-[420px] object-cover">
+            </div>
+            <div class="bg-primary flex flex-col justify-center px-8 md:px-16 space-y-6 h-[420px]">
+                <h4 class="text-2xl font-bold">Teamwork begins by building trust</h4>
+                <p class="text-sm opacity-90">
+                    Don't be into trends. Don't make fashion own you, but you decide what you are, what you want to express by the way you dress and the way to live
+                </p>
+                <button class="bg-white text-primary w-fit px-10 py-3 font-medium hover:bg-gray-100 transition">Shop</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- More to Explore -->
+    <section class="container mx-auto px-4 py-12">
+        <h3 class="text-xl font-semibold mb-6">More to explore</h3>
+        <div class="grid md:grid-cols-2 gap-6">
+            <div>
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500" alt="Orange dress explore" class="w-full h-72 object-cover">
+                <p class="mt-4 text-sm">We are always interested in getting to our local Registered Massage Therapists!</p>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=500" alt="Orange top explore" class="w-full h-72 object-cover">
+                <p class="mt-4 text-sm">We hire those who have a passion for their industry, and a desire to help their community</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="container mx-auto px-4 py-16 border-t border-white/20">
+        <div class="grid md:grid-cols-4 gap-10">
+            <!-- Brand Column -->
+            <div class="space-y-4">
+                <div class="text-2xl font-bold">
+                    <span class="text-primary">o</span>dacity
+                </div>
+                <p class="text-xs text-gray-300 max-w-xs">
+                    Is a practice committed to helping patients be pain-free, we are always accepting resumes from those clinicians and administrative staff who pride themselves on accepting new challenges
+                </p>
+                <div class="flex gap-3">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/200px-Google_Play_Store_badge_EN.svg.png" alt="Google Play" class="h-8">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Download_on_the_App_Store_Badge.svg/200px-Download_on_the_App_Store_Badge.svg.png" alt="App Store" class="h-8">
+                </div>
+            </div>
+            <!-- Category Column -->
+            <div>
+                <h5 class="font-semibold mb-4">Catagory</h5>
+                <ul class="text-sm space-y-2 text-gray-300">
+                    <li>Physiotherapist</li>
+                    <li>Chiropractor</li>
+                    <li>Registered Massage</li>
+                    <li>Therapist</li>
+                    <li>Osteopathic Manual Practitioner</li>
+                </ul>
+            </div>
+            <!-- About Column -->
+            <div>
+                <h5 class="font-semibold mb-4">About</h5>
+                <ul class="text-sm space-y-2 text-gray-300">
+                    <li>Competitive Per</li>
+                    <li>Treatment</li>
+                    <li>Compensation</li>
+                    <li>Additional Income</li>
+                    <li>Through Enhanced Treatment Modalities</li>
+                </ul>
+            </div>
+            <!-- Support Column -->
+            <div>
+                <h5 class="font-semibold mb-4">Support</h5>
+                <ul class="text-sm space-y-2 text-gray-300">
+                    <li>FAQ</li>
+                    <li>Massage Expert</li>
+                    <li>Provincial</li>
+                </ul>
+            </div>
+        </div>
+        <div class="mt-12 flex justify-between items-center text-xs text-gray-400">
+            <span>Design By Sourav Aich</span>
+            <div class="flex gap-4">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+                <i class="fa-brands fa-pinterest"></i>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
